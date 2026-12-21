@@ -109,6 +109,7 @@ python3 -m http.server 8080
 ├── docs/
 │   ├── app.png    # screenshot of the interface
 │   └── gallery/   # one sample image for each mode
+├── LICENSE
 └── README.md
 ```
 
@@ -121,6 +122,10 @@ python3 -m http.server 8080
 ## Browser support
 
 The app works in all current versions of Chrome, Edge, Firefox and Safari, on desktop and mobile. On narrow screens the canvas scales down and keeps its aspect ratio.
+
+## License
+
+This project uses the [MIT License](LICENSE). You can use, change and share the code, also commercially. Keep the copyright notice.
 
 ---
 
